@@ -10,4 +10,4 @@ Open `game/index.html` in desktop Chrome. No network needed.
 ![rank](https://make.fun/badge/best-flight-game-20261219-1200/TS-1989/dusk-runway-flight/rank.svg)
 ![reward](https://make.fun/badge/best-flight-game-20261219-1200/TS-1989/dusk-runway-flight/reward.svg)
 
-Bounty: https://make.fun/bounty/best-flight-game-20261219-1200
+[Make the best flight game on make.fun](https://make.fun/bounty/best-flight-game-20261219-1200)
